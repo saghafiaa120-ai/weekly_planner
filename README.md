@@ -1,6 +1,6 @@
-# برنامه‌ساز هفتگی | Weekly Planner
-
 <div align="center">
+
+# برنامه‌ساز هفتگی | Weekly Planner
 
 **یک برنامه‌ریز هفتگی سبک، زیبا و کاملاً آفلاین برای مرورگر**
 
@@ -10,6 +10,8 @@ A lightweight, beautiful, fully offline weekly planner that runs in your browser
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
+[فارسی](#-فارسی) · [English](#-english) · [Quick Start](#-اجرای-سریع--quick-start)
 
 </div>
 
